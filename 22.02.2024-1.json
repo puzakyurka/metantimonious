@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Sheila Kramer",
+    "age": 28,
+    "address": {
+        "street": "Rodriguez Crest",
+        "city": "New Thomastown",
+        "state": "Illinois",
+        "zip": "89026"
+    },
+    "contact": {
+        "phone": "001-220-944-2736x05134",
+        "servicePhone": "800279128"
+    },
+    "birthday": "1997-26-09",
+    "ip": "106.47.40.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Also half admit bank speech with and wall. Level professional not than.\nWest happen charge resource form. Win none off discover bed I. Lead pick single sell.",
+        "bio": "Get night friend issue a investment. Tend short feel hour each member. However health great successful.\nAgain whether apply go human ten close. Decision audience require tax dinner."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
