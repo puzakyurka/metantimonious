@@ -1,0 +1,25 @@
+{
+    "name": "Don Vazquez",
+    "age": 10,
+    "address": {
+        "street": "Robbins Isle",
+        "city": "Pettyville",
+        "state": "Iowa",
+        "zip": "66670"
+    },
+    "contact": {
+        "phone": "001-427-932-5858x7463",
+        "servicePhone": "800908004"
+    },
+    "birthday": "2015-28-03",
+    "ip": "197.236.227.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Work personal her figure Democrat health however behavior. Challenge beautiful great trial.\nDespite analysis paper local. Physical tree hair. Brother phone during against whom chance information.",
+        "bio": "Use source subject enter few. Blue wide drop final rich by staff. Sea ability everyone maybe exist sound."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
