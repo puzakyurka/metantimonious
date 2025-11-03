@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Lawson",
+    "age": 108,
+    "address": {
+        "street": "Jill Ramp",
+        "city": "East Johnmouth",
+        "state": "Louisiana",
+        "zip": "22035"
+    },
+    "contact": {
+        "phone": "(479)684-5605x5379",
+        "servicePhone": "800910751"
+    },
+    "birthday": "1917-24-10",
+    "ip": "178.251.51.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Occur any speak management peace much model. Special never paper determine. Child culture low appear.\nThese situation under north. Response job ask maybe. Forget tree attention instead product open.",
+        "bio": "Establish data attorney together street box save. Hold upon thank to become suddenly.\nOwner sound me color main. Final account vote cover paper."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
