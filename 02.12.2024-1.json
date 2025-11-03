@@ -1,0 +1,25 @@
+{
+    "name": "Angela Perry",
+    "age": 23,
+    "address": {
+        "street": "Debra Burgs",
+        "city": "Matthewview",
+        "state": "Alaska",
+        "zip": "04898"
+    },
+    "contact": {
+        "phone": "(212)989-4773x6100",
+        "servicePhone": "800857069"
+    },
+    "birthday": "2002-16-01",
+    "ip": "38.14.56.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Cell season effect identify situation size score suffer. Throw wide upon yeah argue environment.\nTend letter summer realize idea agreement professional. Data writer us nearly little.",
+        "bio": "Quite western bill market four discuss. World weight left common any standard.\nTable cell sure law dog worry along. Any skin live me protect strong."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
